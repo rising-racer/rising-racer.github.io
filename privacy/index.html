@@ -22,7 +22,7 @@
 <body>
 <main>
 <h1>Rising Racer – Privacy Policy</h1>
-<p class="meta">Effective date: November 18, 2026 · Publisher and data controller: Sidewrks Bilişim Teknolojileri Anonim Şirketi · Contact: <a href="mailto:oguz@sidewrks.co">oguz@sidewrks.co</a> · <a href="tr/">Türkçe</a></p>
+<p class="meta">Effective date: November 25, 2026 · Publisher and data controller: Sidewrks Bilişim Teknolojileri Anonim Şirketi · Contact: <a href="mailto:oguz@sidewrks.co">oguz@sidewrks.co</a> · <a href="tr/">Türkçe</a></p>
 
 <p>This policy explains what information the mobile game <strong>Rising Racer</strong> (the “Game”) collects, why, and the
 choices you have. The Game is published by Sidewrks Bilişim Teknolojileri Anonim Şirketi (“Sidewrks”, “we”, “us”), Üniversiteler Mah. 1596. Cad. Teknokent Kuluçka Merkez Binası No:6/C-11, Çankaya/Ankara, Türkiye, which is the data controller for the processing described here. By using the Game you agree to this policy.</p>
@@ -41,6 +41,8 @@ login. Your career, garage and settings are stored on your device. Your game pro
   <li><strong>Purchase information</strong>: which in-app product was bought, price and currency. Payments are handled entirely
     by Google Play or the Apple App Store; we never see your card or payment details.</li>
   <li><strong>Crash and performance data</strong>: diagnostic information when the Game crashes or misbehaves.</li>
+  <li><strong>Notification data</strong>: if you allow notifications, a notification token (Firebase Cloud Messaging) so we
+    can send them to your device, and whether a notification was opened.</li>
 </ul>
 
 <h2>2. Why we use it</h2>
@@ -61,12 +63,12 @@ Game, and the performance of a contract when you make a purchase.</p>
 <table>
   <tr><th>Service</th><th>Purpose</th><th>Policy</th></tr>
   <tr><td>Google AdMob (Google Mobile Ads SDK) and Google User Messaging Platform</td><td>Ads, ad measurement, the consent form</td><td><a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></td></tr>
-  <tr><td>Meta (Facebook SDK, App Events)</td><td>Measuring our ad campaigns on Facebook and Instagram</td><td><a href="https://www.facebook.com/privacy/policy/">facebook.com/privacy/policy</a></td></tr>
-  <tr><td>Google Firebase (Analytics, Crashlytics)</td><td>Usage analytics, crash reports</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
+  <tr><td>Meta (Facebook SDK, App Events)</td><td>Measuring our ad campaigns on Facebook and Instagram (installs, in-game progress and purchases)</td><td><a href="https://www.facebook.com/privacy/policy/">facebook.com/privacy/policy</a></td></tr>
+  <tr><td>Google Firebase (Analytics, Crashlytics, Cloud Messaging, Remote Config, A/B Testing)</td><td>Usage analytics, crash reports, notifications, updating and testing game settings remotely</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
   <tr><td>Google Play Billing / Apple App Store</td><td>In-app purchases</td><td><a href="https://policies.google.com/privacy">Google</a> · <a href="https://www.apple.com/legal/privacy/">Apple</a></td></tr>
   <tr><td>Google Play Games Services (Saved Games, Android)</td><td>Backing up and restoring your game progress, signed in automatically with your Google account</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
   <tr><td>Apple iCloud (iOS)</td><td>Backing up and restoring your game progress with your Apple ID</td><td><a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></td></tr>
-  <tr><td>Unity</td><td>Game engine (crash and performance diagnostics)</td><td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com</a></td></tr>
+  <tr><td>Unity</td><td>Game engine (Unity's own analytics and crash reporting services are off)</td><td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com</a></td></tr>
 </table>
 </div>
 <p>We do not sell your personal information for money. Sharing advertising identifiers with ad partners for personalised
@@ -75,12 +77,12 @@ advertising may count as “selling” or “sharing” under some US state laws
 <h2 id="delete">4. Your choices</h2>
 <ul>
   <li><strong>Consent and privacy choices</strong>: where a consent form is shown, you can change your choice at any time in
-    the Game under <em>Me → Settings → Privacy</em>.</li>
+    the Game under <em>Pilot → Settings → Privacy</em>.</li>
   <li><strong>iOS tracking</strong>: you can allow or deny tracking when asked, and change it later in iOS Settings → Privacy &amp;
     Security → Tracking.</li>
   <li><strong>Android ads</strong>: you can reset or delete your advertising ID in Android Settings → Google → Ads (or Privacy → Ads).</li>
-  <li><strong>Delete my data</strong>: <em>Me → Settings → Privacy → Delete my data</em> erases everything the Game stores on your
-    device and deletes the cloud backup of your progress. Uninstalling the Game removes the data on the device only; the cloud
+  <li><strong>Delete my data</strong>: <em>Pilot → Settings → Privacy → Delete my data</em> erases everything the Game stores on your
+    device, deletes the cloud backup of your progress and stops sending data for the rest of that session. Uninstalling the Game removes the data on the device only; the cloud
     backup stays so you can restore it later. You can also remove it in your Google Play Games or iCloud settings.</li>
   <li><strong>Data held by partners</strong>: to access or delete data held by the services above, email us with your
     advertising ID (shown in your device settings) and we will forward your request, or contact the service directly.</li>
@@ -89,7 +91,7 @@ advertising may count as “selling” or “sharing” under some US state laws
 <h2>5. Retention and security</h2>
 <p>On-device data stays until you delete it or uninstall the Game. The cloud backup stays until you use Delete my data or
 remove it in your Google Play Games or iCloud settings. Third-party services keep data for the periods described
-in their policies (for example Firebase Analytics keeps event data for up to 14 months). Data is sent over encrypted (HTTPS)
+in their policies (for example Firebase Analytics keeps event data for up to 14 months, and Crashlytics keeps crash reports for 90 days). Data is sent over encrypted (HTTPS)
 connections. Some partners process data outside your country, including in the United States, using legally recognised
 safeguards.</p>
 
